@@ -3,6 +3,8 @@ import { prisma } from '@/lib/db/prisma'
 import { createOrder } from '@/lib/razorpay/orders'
 import { donationSchema } from '@/lib/utils/validation'
 
+export const dynamic = 'force-dynamic'
+
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json()

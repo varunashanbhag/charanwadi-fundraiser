@@ -1,4 +1,4 @@
-import { razorpay } from './client'
+import { getRazorpay } from './client'
 
 export interface CreateOrderParams {
   amount: number // in rupees
@@ -25,7 +25,7 @@ export async function createOrder(params: CreateOrderParams): Promise<RazorpayOr
   // Convert rupees to paise
   const amountInPaise = Math.round(amount * 100)
 
-  const order = await razorpay.orders.create({
+  const order = await getRazorpay().orders.create({
     amount: amountInPaise,
     currency,
     receipt: receipt || `rcpt_${Date.now()}`,
