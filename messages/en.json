@@ -1,0 +1,102 @@
+{
+  "site": {
+    "title": "Charanvadi Temple Fundraiser",
+    "description": "Help us build a sacred space for our community"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "gallery": "Gallery",
+    "updates": "Updates",
+    "donate": "Donate"
+  },
+  "hero": {
+    "title": "Help Us Build the Charanvadi Temple",
+    "subtitle": "Join our community in building a sacred space for generations to come",
+    "donateNow": "Donate Now"
+  },
+  "progress": {
+    "raised": "raised",
+    "of": "of",
+    "goal": "goal",
+    "donors": "generous donors",
+    "funded": "funded"
+  },
+  "donation": {
+    "title": "Make a Donation",
+    "amount": "Amount",
+    "amountPlaceholder": "Enter amount in ₹",
+    "suggested": "Suggested amounts",
+    "name": "Your Name",
+    "namePlaceholder": "Enter your full name",
+    "email": "Email Address",
+    "emailPlaceholder": "Enter your email",
+    "phone": "Phone Number",
+    "phonePlaceholder": "10-digit mobile number",
+    "phoneOptional": "(optional)",
+    "message": "Message",
+    "messagePlaceholder": "Leave a message (optional)",
+    "displayPublic": "Display my name on the donor wall",
+    "pay": "Pay",
+    "processing": "Processing..."
+  },
+  "donorWall": {
+    "title": "Our Generous Donors",
+    "viewAll": "View All Donors",
+    "loadMore": "Load More",
+    "anonymous": "Well-wisher"
+  },
+  "gallery": {
+    "title": "Construction Progress",
+    "viewAll": "View Gallery"
+  },
+  "updates": {
+    "title": "Latest Updates",
+    "viewAll": "View All Updates"
+  },
+  "share": {
+    "title": "Share this campaign",
+    "whatsapp": "WhatsApp",
+    "facebook": "Facebook",
+    "twitter": "Twitter",
+    "copyLink": "Copy Link",
+    "copied": "Link copied!"
+  },
+  "success": {
+    "title": "Thank You!",
+    "message": "Your donation of {amount} was successful.",
+    "emailSent": "A confirmation email has been sent to {email}",
+    "receiptId": "Receipt ID",
+    "shareContribution": "Share Your Contribution",
+    "backToCampaign": "Back to Campaign"
+  },
+  "error": {
+    "paymentFailed": "Payment Failed",
+    "paymentFailedMessage": "Your payment could not be processed. Please try again.",
+    "tryAgain": "Try Again",
+    "contactSupport": "Contact Support"
+  },
+  "validation": {
+    "required": "This field is required",
+    "minAmount": "Minimum donation is ₹1",
+    "maxAmount": "Maximum donation is ₹10,00,000",
+    "invalidEmail": "Please enter a valid email address",
+    "invalidPhone": "Please enter a valid 10-digit phone number",
+    "nameTooShort": "Name must be at least 2 characters",
+    "messageTooLong": "Message must be less than 500 characters"
+  },
+  "footer": {
+    "project": "Charanvadi Temple Construction Project",
+    "location": "Wada, Maharashtra",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "madeWith": "Made with",
+    "for": "for Charanvadi"
+  },
+  "language": {
+    "en": "English",
+    "hi": "हिंदी",
+    "mr": "मराठी"
+  }
+}
